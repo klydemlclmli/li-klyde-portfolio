@@ -48,7 +48,7 @@ function Navbar({sectionIds}) {
                                       lg:px-[15px] lg:py-[20px] lg:top-auto lg:opacity-0
                                       lg:shadow-lg'>
               <NavbarBtn link={sectionIds.home} label="HOME" func={closeNavBar}/>
-              <NavbarBtn link={sectionIds.about} label="ABOUT" func={closeNavBar}/>
+              <NavbarBtn link={sectionIds.about} label="ABOUT ME" func={closeNavBar}/>
               <NavbarBtn link={sectionIds.projects} label="PROJECTS" func={closeNavBar}/>
               <NavbarBtn link={sectionIds.designs} label="DESIGNS" func={closeNavBar}/>
               <NavbarBtn link={sectionIds.contact} label="CONTACT" func={closeNavBar}/>
