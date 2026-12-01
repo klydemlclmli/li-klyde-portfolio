@@ -66,7 +66,6 @@ function Home() {
       <Navbar sectionIds={sectionIds}/>
       <Hero/>
       <About sectionIds={sectionIds}/>
-      <Projects sectionIds={sectionIds} slideTo={slideTo}/>
       <Designs sectionIds={sectionIds}
               tuklaspital={tuklaspital}
               coreMockup={coreMockup}
@@ -74,6 +73,7 @@ function Home() {
               exam={exam}
               revised={revised}
               medgrocer={medgrocer}/>
+      <Projects sectionIds={sectionIds} slideTo={slideTo}/>
       <Footer sectionIds={sectionIds}/>
     </div>
   )

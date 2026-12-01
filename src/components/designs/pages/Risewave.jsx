@@ -17,8 +17,8 @@ export default function CoreMockups() {
         title = 'Risewave'
         tool = 'Figma'
         year = '2023'
-        btnText = 'VIEW DESIGN'
-        link = 'https://www.figma.com/file/PCfuWOk1RNACTUAPRg3JjG/Li_Klyde_RisewaveTemplate?type=design&node-id=0%3A1&mode=design&t=q0GjJr4CfnzZ2y8L-1'
+        btnText = 'VIEW PROTOTYPE'
+        link = 'https://www.figma.com/proto/eXH9e52YCb4QhVZKyUtn75/Li_Klyde_RisewaveTemplate--Copy-?node-id=2531-376&p=f&t=AC8mT3aDeyJ9uwp7-0&scaling=scale-down-width&content-scaling=fixed&page-id=2531%3A132&starting-point-node-id=2531%3A376&show-proto-sidebar=1'
         description = 'A web design for a client, Risewave, during my internship at Syntactics, Inc.'
       />
 

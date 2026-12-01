@@ -49,8 +49,8 @@ function Navbar({sectionIds}) {
                                       lg:shadow-lg'>
               <NavbarBtn link={sectionIds.home} label="HOME" func={closeNavBar}/>
               <NavbarBtn link={sectionIds.about} label="ABOUT ME" func={closeNavBar}/>
-              <NavbarBtn link={sectionIds.projects} label="PROJECTS" func={closeNavBar}/>
               <NavbarBtn link={sectionIds.designs} label="DESIGNS" func={closeNavBar}/>
+              <NavbarBtn link={sectionIds.projects} label="PROJECTS" func={closeNavBar}/>
               <NavbarBtn link={sectionIds.contact} label="CONTACT" func={closeNavBar}/>
           <button onClick={closeNavBar} 
                   className='lg:hidden'>
