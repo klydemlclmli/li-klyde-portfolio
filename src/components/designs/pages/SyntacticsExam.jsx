@@ -18,7 +18,7 @@ export default function SyntacticsExam() {
         tool = 'Figma'
         year = '2023'
         btnText = 'VIEW PROTOTYPE'
-        link = 'https://www.figma.com/proto/IoTkkyDfH3xT8hOxJppueA/Li_OnlineExam_Design_REVISED_V1--Copy-?node-id=72-2461&p=f&t=qftPJpUOlxffdDwp-0&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=72%3A2461&show-proto-sidebar=1'
+        link = 'https://www.figma.com/proto/IoTkkyDfH3xT8hOxJppueA/Li_OnlineExam_Design_REVISED_V1--Copy-?node-id=72-2461&p=f&t=9CC5B3w2qkyNZAuO-0&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=72%3A2461&show-proto-sidebar=1'
         description = 'A revamped design for the online examination website for my internship company, Syntactics, Inc.'
       />
 

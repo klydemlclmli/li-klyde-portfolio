@@ -17,8 +17,8 @@ export default function SyntacticsExamRevised() {
         title = 'Syntactics’ Revamp Online Examination (Revised)'
         tool = 'Figma'
         year = '2023'
-        btnText = 'VIEW DESIGN'
-        link = 'https://www.figma.com/file/uakHBO1nNBVsC1dmWlJhAw/Li_OnlineExam_Design_REVISED?type=design&node-id=0%3A1&mode=design&t=yjULIcKmQNY46sfw-1'
+        btnText = 'VIEW PROTOTYPE'
+        link = 'https://www.figma.com/proto/eFcaWCFjMzYzsMyp1YnU5j/Li_OnlineExam_Design_REVISED--Copy-?node-id=72-2461&p=f&t=w5uCcTkY9EwyVuO7-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=72%3A2461&show-proto-sidebar=1'
         description = 'A revised version of the revamped online examination website design for Syntactics, Inc.'
       />
 
